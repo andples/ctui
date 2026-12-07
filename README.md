@@ -25,8 +25,8 @@ ct                                  # the TUI
 Homebrew (macOS and Linux, prebuilt, all 39 themes):
 
 ```sh
-brew tap andples/ctui
-brew trust andples/ctui             # Homebrew 6+ refuses untrusted taps without this
+brew tap andples/tap
+brew trust andples/tap             # Homebrew 6+ refuses untrusted taps without this
 brew install ctui
 ```
 
